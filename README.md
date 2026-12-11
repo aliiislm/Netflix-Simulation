@@ -31,7 +31,7 @@ This project simulates the core experience of a streaming platform, allowing use
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/aliiislm/Netflix-simulation-project.git
+   git clone https://github.com/aliiislm/Netflix-Simulation.git
    ```
 
 2. Open the project in IntelliJ IDEA.
